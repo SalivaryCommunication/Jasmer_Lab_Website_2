@@ -1,232 +1,225 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.1093/molbev/msag265
-  title: 'MolEvolvR: A web-app for characterizing proteins using molecular evolution
-    and phylogeny'
+- id: pmid:42470268
+  title: Advancing a Community-Grounded, Cross-Disciplinary Dental, Oral, and Craniofacial
+    Research Workforce.
   authors:
-  - Faisal S Alquaddoomi
-  - Joseph T Burke
-  - Lo Sosinski
-  - Evan P Brenner
-  - David A Mayer
-  - Samuel Z Chen
-  - Jacob D Krol
-  - Vince P Rubinetti
-  - Ethan P Wolfe
-  - Shaddai Amolitos
-  - Kellen M Reason
-  - John B Johnston
-  - Janani Ravi
-  publisher: Molecular Biology and Evolution
-  date: '2026-11-18'
-  link: https://doi.org/hcpr59
-  orcid: 0000-0002-4655-3773
+  - "D T Garc\xEDa"
+  - K Jasmer
+  - S Duarte
+  - M Charles-Ayinde
+  publisher: JDR clinical and translational research
+  date: '2026-07-18'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/42470268
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.patter.2026.101514
-  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
+- id: doi:10.1007/s10585-024-10325-y
+  title: Pulmonary lysyl oxidase expression and its role in seeding Lewis lung carcinoma
+    cells
   authors:
-  - Dave Bunten
-  - Jenna Tomkinson
-  - Erik Serrano
-  - Michael J. Lippincott
-  - Kenneth I. Brewer
-  - Vince Rubinetti
-  - Faisal Alquaddoomi
-  - Gregory P. Way
-  publisher: Patterns
-  date: '2026-05-01'
-  link: https://doi.org/hbvg3p
-  orcid: 0000-0002-4655-3773
+  - Kimberly J. Jasmer
+  - Vinit C. Shanbhag
+  - "Kevin Mu\xF1oz Forti"
+  - Lucas T. Woods
+  - Nikita S. Gudekar
+  - Gary A. Weisman
+  - Michael J. Petris
+  publisher: Clinical &amp; Experimental Metastasis
+  date: '2024-12-23'
+  link: https://doi.org/hcztg9
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2025.06.19.660613
-  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
+- id: pmid:37572177
+  title: Tumoral P2Y
   authors:
-  - Dave Bunten
-  - Jenna Tomkinson
-  - Erik Serrano
-  - Michael J. Lippincott
-  - Kenneth I. Brewer
-  - Vince Rubinetti
-  - Faisal Alquaddoomi
-  - Gregory P. Way
-  publisher: openRxiv
-  date: '2025-06-25'
-  link: https://doi.org/g9rfr3
-  orcid: 0000-0002-4655-3773
+  - "Kevin Mu\xF1oz Forti"
+  - Lucas T Woods
+  - Kimberly J Jasmer
+  - Jean M Camden
+  - Gary A Weisman
+  publisher: Purinergic signalling
+  date: '2023-08-12'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/37572177
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1093/nar/gkad1082
-  title: "The Monarch Initiative in 2024: an analytic platform integrating phenotypes,\
-    \ genes\_and diseases across species"
+- id: pmid:38559587
+  title: "Cell type-specific transforming growth factor-\u03B2 (TGF-\u03B2) signaling\
+    \ in the regulation of salivary gland fibrosis and regeneration."
   authors:
-  - Tim E Putman
-  - Kevin Schaper
-  - Nicolas Matentzoglu
-  - "Vincent\_P Rubinetti"
-  - "Faisal\_S Alquaddoomi"
-  - Corey Cox
-  - J Harry Caufield
-  - Glass Elsarboukh
-  - Sarah Gehrke
-  - Harshad Hegde
-  - "Justin\_T Reese"
-  - Ian Braun
-  - "Richard\_M Bruskiewich"
-  - Luca Cappelletti
-  - Seth Carbon
-  - "Anita\_R Caron"
-  - "Lauren\_E Chan"
-  - "Christopher\_G Chute"
-  - "Katherina\_G Cortes"
-  - "Vin\xEDcius De\_Souza"
-  - Tommaso Fontana
-  - "Nomi\_L Harris"
-  - "Emily\_L Hartley"
-  - Eric Hurwitz
-  - "Julius\_O B Jacobsen"
-  - Madan Krishnamurthy
-  - "Bryan\_J Laraway"
-  - "James\_A McLaughlin"
-  - "Julie\_A McMurry"
-  - "Sierra\_A T Moxon"
-  - "Kathleen\_R Mullen"
-  - "Shawn\_T O\u2019Neil"
-  - "Kent\_A Shefchek"
-  - Ray Stefancsik
-  - Sabrina Toro
-  - "Nicole\_A Vasilevsky"
-  - "Ramona\_L Walls"
-  - "Patricia\_L Whetzel"
-  - David Osumi-Sutherland
-  - Damian Smedley
-  - "Peter\_N Robinson"
-  - "Christopher\_J Mungall"
-  - "Melissa\_A Haendel"
-  - "Monica\_C Munoz-Torres"
-  publisher: Nucleic Acids Research
-  date: '2023-11-24'
-  link: https://doi.org/gs6kmr
-  orcid: 0000-0002-4655-3773
+  - "Kevin Mu\xF1oz Forti"
+  - Gary A Weisman
+  - Kimberly J Jasmer
+  publisher: Journal of oral biology and craniofacial research
+  date: '2024-03-21'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/38559587
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2023.10.11.560955
-  title: Integration of 168,000 samples reveals global patterns of the human gut microbiome
+- id: pmid:36219327
+  title: Therapeutic potential for P2Y
   authors:
-  - Richard J. Abdill
-  - Samantha P. Graham
-  - Vincent Rubinetti
-  - Frank W. Albert
-  - Casey S. Greene
-  - Sean Davis
-  - Ran Blekhman
-  publisher: openRxiv
-  date: '2023-10-11'
-  link: https://doi.org/gsvf5z
-  orcid: 0000-0002-4655-3773
+  - Kimberly J Jasmer
+  - "Kevin Mu\xF1oz Forti"
+  - Lucas T Woods
+  - Seunghee Cha
+  - Gary A Weisman
+  publisher: Purinergic signalling
+  date: '2022-10-11'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/36219327
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1093/nar/gkad289
-  title: 'MyGeneset.info: an interactive and programmatic platform for community-curated
-    and user-created collections of genes'
+- id: doi:10.1016/j.bbamcr.2020.118893
+  title: Copper metabolism as a unique vulnerability in cancer
   authors:
-  - Ricardo Avila
-  - Vincent Rubinetti
-  - Xinghua Zhou
-  - Dongbo Hu
-  - Zhongchao Qian
-  - Marco Alvarado Cano
-  - Everaldo Rodolpho
-  - Ginger Tsueng
-  - Casey Greene
-  - Chunlei Wu
-  publisher: Nucleic Acids Research
-  date: '2023-04-18'
-  link: https://doi.org/gr5hb5
-  orcid: 0000-0002-4655-3773
+  - Vinit C. Shanbhag
+  - Nikita Gudekar
+  - Kimberly Jasmer
+  - Christos Papageorgiou
+  - Kamal Singh
+  - Michael J. Petris
+  publisher: Biochimica et Biophysica Acta (BBA) - Molecular Cell Research
+  date: '2021-02-01'
+  link: https://doi.org/g93n8f
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2023.01.05.522941
-  title: Hetnet connectivity search provides rapid insights into how two biomedical
-    entities are related
+- id: doi:10.1016/j.oraloncology.2020.104808
+  title: P2Y2 receptors mediate nucleotide-induced EGFR phosphorylation and stimulate
+    proliferation and tumorigenesis of head and neck squamous cell carcinoma cell
+    lines
   authors:
-  - Daniel S. Himmelstein
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Kyle Kloster
-  - Benjamin J. Heil
-  - Faisal Alquaddoomi
-  - Dongbo Hu
-  - David N. Nicholson
-  - Yun Hao
-  - Blair D. Sullivan
-  - Michael W. Nagle
-  - Casey S. Greene
-  publisher: openRxiv
-  date: '2023-01-07'
-  link: https://doi.org/grmcb9
-  orcid: 0000-0002-4655-3773
+  - Lucas T. Woods
+  - Kimberly J. Jasmer
+  - "Kevin Mu\xF1oz Forti"
+  - Vinit C. Shanbhag
+  - Jean M. Camden
+  - Laurie Erb
+  - Michael J. Petris
+  - Gary A. Weisman
+  publisher: Oral Oncology
+  date: '2020-10-01'
+  link: https://doi.org/hczthb
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1093/gigascience/giad047
-  title: Hetnet connectivity search provides rapid insights into how biomedical entities
-    are related
+- id: doi:10.1111/pcmr.12905
+  title: "Heme oxygenase promotes B\u2010Raf\u2010dependent melanosphere formation"
   authors:
-  - Daniel S Himmelstein
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Kyle Kloster
-  - Benjamin J Heil
-  - Faisal Alquaddoomi
-  - Dongbo Hu
-  - David N Nicholson
-  - Yun Hao
-  - Blair D Sullivan
-  - Michael W Nagle
-  - Casey S Greene
-  publisher: GigaScience
-  date: '2022-12-28'
-  link: https://doi.org/gsd85n
-  orcid: 0000-0002-4655-3773
+  - Kimberly J. Jasmer
+  - Jie Hou
+  - Philip Mannino
+  - Jianlin Cheng
+  - Mark Hannink
+  publisher: Pigment Cell &amp; Melanoma Research
+  date: '2020-07-09'
+  link: https://doi.org/hczthc
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2022.02.18.461833
-  title: 'MolEvolvR: A web-app for characterizing proteins using molecular evolution
-    and phylogeny'
+- id: doi:10.3389/fphar.2020.00222
+  title: 'P2 Receptors as Therapeutic Targets in the Salivary Gland: From Physiology
+    to Dysfunction'
   authors:
-  - Faisal S Alquaddoomi
-  - Joseph T Burke
-  - Lo Sosinski
-  - David A Mayer
-  - Evan P Brenner
-  - Samuel Z Chen
-  - Jacob D Krol
-  - Ethan P Wolfe
-  - Vincent P Rubinetti
-  - Shaddai Amolitos
-  - Kellen M Reason
-  - John B Johnston
-  - Janani Ravi
-  publisher: openRxiv
-  date: '2022-02-22'
-  link: https://doi.org/gstx7j
-  orcid: 0000-0002-4655-3773
+  - Mahmoud G. Khalafalla
+  - Lucas T. Woods
+  - Kimberly J. Jasmer
+  - "Kevin Mu\xF1oz Forti"
+  - Jean M. Camden
+  - Janicke L. Jensen
+  - Kirsten H. Limesand
+  - Hilde K. Galtung
+  - Gary A. Weisman
+  publisher: Frontiers in Pharmacology
+  date: '2020-03-13'
+  link: https://doi.org/hczthd
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1186/s13059-020-02021-3
-  title: Compressing gene expression data using multiple latent space dimensionalities
-    learns complementary biological representations
+- id: pmid:30890638
+  title: ATP7A delivers copper to the lysyl oxidase family of enzymes and promotes
+    tumorigenesis and metastasis.
   authors:
-  - Gregory P. Way
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Daniel S. Himmelstein
-  - Casey S. Greene
-  publisher: Genome Biology
-  date: '2020-05-11'
-  link: https://doi.org/gg2mjh
-  orcid: 0000-0002-4655-3773
+  - Vinit Shanbhag
+  - Kimberly Jasmer-McDonald
+  - Sha Zhu
+  - Adam L Martin
+  - Nikita Gudekar
+  - Aslam Khan
+  - Erik Ladomersky
+  - Kamlendra Singh
+  - Gary A Weisman
+  - Michael J Petris
+  publisher: Proceedings of the National Academy of Sciences of the United States
+    of America
+  date: '2019-03-19'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/30890638
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:WOS:000446486100130
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000446486100130
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1158/1538-7445.AM2017-5806
+  title: 'Abstract 5806: Exploring the role of copper-dependent lysyl oxidase (LOX)
+    in metastatic growth'
+  authors:
+  - Kimberly Jasmer-McDonald
+  - Michael Petris
+  - Vinit Shanbhag
+  - Nikita Gudekar
+  publisher: Cancer Research
+  date: '2017-07-01'
+  link: https://doi.org/hczthf
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:25019514
+  title: 'Induction of heme oxygenase I (HMOX1) by HPP-4382: a novel modulator of
+    Bach1 activity.'
+  authors:
+  - Otis C Attucks
+  - Kimberly J Jasmer
+  - Mark Hannink
+  - Jareer Kassis
+  - Zhenping Zhong
+  - Suparna Gupta
+  - Sam F Victory
+  - Mustafa Guzel
+  - Dharma Rao Polisetti
+  - Robert Andrews
+  - Adnan M M Mjalli
+  - Matthew J Kostura
+  publisher: PloS one
+  date: '2014-07-14'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/25019514
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:26505893
+  title: 'Quercetin Attenuates Inflammatory Responses in BV-2 Microglial Cells: Role
+    of MAPKs on the Nrf2 Pathway and Induction of Heme Oxygenase-1.'
+  authors:
+  - Grace Y Sun
+  - Zihong Chen
+  - Kimberly J Jasmer
+  - Dennis Y Chuang
+  - Zezong Gu
+  - Mark Hannink
+  - Agnes Simonyi
+  publisher: PloS one
+  date: '2015-10-27'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/26505893
+  orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1371/journal.pcbi.1007128
@@ -242,9 +235,6 @@
   publisher: PLOS Computational Biology
   date: '2020-12-04'
   link: https://doi.org/c7np
-  orcid: 0000-0002-4655-3773
-  plugin: sources.py
-  file: sources.yaml
   type: paper
   description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed
     do eiusmod tempor incididunt ut labore et dolore magna aliqua.
@@ -261,21 +251,8 @@
   - open science
   - collaboration
   repo: greenelab/meta-review
-- id: doi:10.1101/573782
-  title: Sequential compression of gene expression across dimensionalities and methods
-    reveals no single best method or dimensionality
-  authors:
-  - Gregory P. Way
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Daniel S. Himmelstein
-  - Casey S. Greene
-  publisher: openRxiv
-  date: '2019-03-11'
-  link: https://doi.org/gfxjxf
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.csbj.2020.05.017
   title: Constructing knowledge graphs and their biomedical applications
   authors:
