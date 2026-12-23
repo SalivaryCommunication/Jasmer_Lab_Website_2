@@ -1,47 +1,49 @@
-- title: Cool Dataset
-  subtitle: a subtitle
+- title: Purinergic Signaling (P2Y10R) in Sjögren's Disease
+  subtitle: NIDCR R03DE033729
   group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  image: images/project-sjogrens.jpg
+  description: >-
+    Illuminating the role of the novel G protein-coupled P2Y10 receptor in Sjögren's
+    disease pathophysiology, immune cell crosstalk, and salivary gland inflammation.
   tags:
-    - resource
+    - Sjögren's disease
+    - purinergic signaling
+    - immunology
 
-- title: Cool Package
-  subtitle: a subtitle
+- title: P2X7 Receptor & Radiation-Induced Salivary Gland Dysfunction
+  subtitle: NIDCR R01DE032032
   group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  image: images/project-radiation.jpg
+  description: >-
+    Investigating the P2X7 receptor for ATP as a therapeutic target to prevent
+    radiation-induced salivary gland injury and decoding radiation-induced bystander
+    signaling between epithelial and immune cells.
   tags:
-    - resource
+    - radiation injury
+    - P2X7R
+    - bystander signaling
 
-- title: Cool Tutorial
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: Combined Chemoradiation & 3D Salivary Organoid Models
+  subtitle: Translational Epithelial Biology
+  group: featured
+  image: images/project-organoids.jpg
+  description: >-
+    Using 3D salivary gland organoids and epithelial cell models to define how
+    combined chemoradiation alters glandular morphology, epithelial integrity, and
+    salivary function.
   tags:
-    - resource
-    - publication
+    - organoids
+    - chemoradiation
+    - epithelial biology
 
-- title: Cool Web App
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: Oral Commensals & Epithelial-Immune Homeostasis
+  subtitle: Host-Microbe Crosstalk
+  image: images/project-microbiome.jpg
+  description: >-
+    Exploring how oral commensal bacteria, such as Haemophilus parainfluenzae,
+    activate aryl hydrocarbon receptor (AhR) signaling in salivary epithelial cells
+    to protect against glandular inflammation.
   tags:
-    - software
-
-- title: Cool Web Server
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - software
+    - microbiome
+    - AhR signaling
+    - homeostasis
