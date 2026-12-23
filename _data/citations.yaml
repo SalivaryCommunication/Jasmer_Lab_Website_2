@@ -72,6 +72,42 @@
   orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
+- id: pmid:35727180
+  title: "Early Dry Eye Disease Onset in a NOD.H-2h4 Mouse Model of Sj\xF6gren's Syndrome."
+  authors:
+  - Lili Li
+  - Kimberly J Jasmer
+  - Jean M Camden
+  - Lucas T Woods
+  - Adam L Martin
+  - Yong Yang
+  - Maria Layton
+  - Michael J Petris
+  - Olga J Baker
+  - Gary A Weisman
+  - Carisa K Petris
+  publisher: Investigative ophthalmology & visual science
+  date: '2022-06-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/35727180
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:33561807
+  title: P2Y
+  authors:
+  - Kimberly J Jasmer
+  - Lucas T Woods
+  - "Kevin Mu\xF1oz Forti"
+  - Adam L Martin
+  - Jean M Camden
+  - Marco Colonna
+  - Gary A Weisman
+  publisher: Archives of oral biology
+  date: '2021-02-03'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/33561807
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1016/j.bbamcr.2020.118893
   title: Copper metabolism as a unique vulnerability in cancer
   authors:
@@ -219,6 +255,36 @@
   publisher: PloS one
   date: '2015-10-27'
   link: https://www.ncbi.nlm.nih.gov/pubmed/26505893
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:33353023
+  title: 'Radiation-Induced Salivary Gland Dysfunction: Mechanisms, Therapeutics and
+    Future Directions.'
+  authors:
+  - Kimberly J Jasmer
+  - Kristy E Gilman
+  - "Kevin Mu\xF1oz Forti"
+  - Gary A Weisman
+  - Kirsten H Limesand
+  publisher: Journal of clinical medicine
+  date: '2020-12-18'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/33353023
+  orcid: 0000-0002-8669-428X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:40697343
+  title: "Salivary gland transcriptomic analysis and immunophenotyping in the IL-14\u03B1\
+    \ transgenic mouse model of Sj\xF6gren's disease."
+  authors:
+  - Lucas T Woods
+  - Kimberly J Jasmer
+  - "Kevin Mu\xF1oz Forti"
+  - Alex Kearns
+  - Gary A Weisman
+  publisher: Frontiers in dental medicine
+  date: '2025-07-08'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/40697343
   orcid: 0000-0002-8669-428X
   plugin: orcid.py
   file: orcid.yaml
