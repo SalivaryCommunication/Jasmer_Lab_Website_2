@@ -4,30 +4,36 @@ nav:
   order: 3
   tooltip: About our team
 ---
-name: Kimberly Jasmer
-image: images/team/2024-11-7_Jasmer, Kimberly_Dental_SCH_4630.jpg
-role: Principle Investigator
-description: Oral Immunology & Infectious Diseases
-links:
-  home-page: [https://tims-website.com/](https://louisville.edu/dentistry/departments/oralhealth/faculty/kimberly-jasmer-phd)
-  email: Kimberly.Jasmer@Louisville.edu
-  twitter: Swimberly
+
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+We are the **EPIC (Epithelial Pathobiology and Immune Crosstalk) for Salivary Research Lab** at the University of Louisville School of Dentistry. Our team of postdoctoral fellows, dental students, and undergraduate researchers works together to decode how epithelial and immune cells communicate in salivary gland health and disease.
 
 {% include section.html %}
 
+## Principal Investigator
+
 {% include list.html data="members" component="portrait" filter="role == 'pi'" %}
+
+{% include section.html %}
+
+## Lab Members
+
 {% include list.html data="members" component="portrait" filter="role != 'pi'" %}
 
 {% include section.html background="images/background.jpg" dark=true %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+## Join Our Team
+
+We are always looking for curious, motivated postdoctoral fellows, graduate students, dental students, and undergraduate researchers to join the EPIC Lab.
+
+{%
+  include button.html
+  link="contact"
+  text="Get in touch"
+  icon="fa-solid fa-arrow-right"
+  flip=true
+%}
 
 {% include section.html %}
 
