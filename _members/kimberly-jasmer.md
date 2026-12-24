@@ -1,6 +1,6 @@
 ---
 name: Kimberly J. Jasmer, PhD
-image: images/kimberly-jasmer.jpg
+image: images/kimberly-jasmer.jpeg
 role: pi
 affiliation: Assistant Professor, Department of Oral Immunology & Infectious Diseases
 aliases:
