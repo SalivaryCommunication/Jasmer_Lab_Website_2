@@ -1,1 +1,1 @@
-Sitemap: http://jasmerlab.org/sitemap.xml
+Sitemap: /sitemap.xml
